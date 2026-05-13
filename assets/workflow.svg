@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="SecretFinder-pro workflow">
+  <rect width="1200" height="520" rx="28" fill="#0f172a"/>
+  <text x="60" y="70" font-family="Segoe UI, Arial" font-size="38" font-weight="800" fill="#e5e7eb">Scanning Workflow</text>
+  <g font-family="Segoe UI, Arial" font-size="20" fill="#e5e7eb">
+    <g transform="translate(70 145)"><rect width="210" height="130" rx="22" fill="#111827" stroke="#334155"/><text x="26" y="48">Input</text><text x="26" y="84" fill="#94a3b8">URL, file, list, Burp</text></g>
+    <g transform="translate(350 145)"><rect width="210" height="130" rx="22" fill="#111827" stroke="#334155"/><text x="26" y="48">Traversal</text><text x="26" y="84" fill="#94a3b8">JS and JSON links</text></g>
+    <g transform="translate(630 145)"><rect width="210" height="130" rx="22" fill="#111827" stroke="#334155"/><text x="26" y="48">Detection</text><text x="26" y="84" fill="#94a3b8">Patterns and filters</text></g>
+    <g transform="translate(910 145)"><rect width="210" height="130" rx="22" fill="#111827" stroke="#334155"/><text x="26" y="48">Review</text><text x="26" y="84" fill="#94a3b8">CLI or HTML report</text></g>
+  </g>
+  <g stroke="#38bdf8" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M285 210h55"/><path d="M565 210h55"/><path d="M845 210h55"/>
+  </g>
+  <g fill="#38bdf8"><path d="M337 200l18 10-18 10z"/><path d="M617 200l18 10-18 10z"/><path d="M897 200l18 10-18 10z"/></g>
+  <rect x="70" y="340" width="1050" height="100" rx="22" fill="#020617" stroke="#1e293b"/>
+  <text x="100" y="382" font-family="Consolas, monospace" font-size="22" fill="#bae6fd">python SecretFinder-pro.py -i urls.txt -o report.html -t 10 --progress --retries 2</text>
+  <text x="100" y="418" font-family="Segoe UI, Arial" font-size="18" fill="#94a3b8">Batch input, recursive asset discovery, threaded requests, compact reviewable output.</text>
+</svg>

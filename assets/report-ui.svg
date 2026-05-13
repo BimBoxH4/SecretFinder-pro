@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650" role="img" aria-label="SecretFinder-pro report UI">
+  <rect width="1200" height="650" rx="28" fill="#020617"/>
+  <rect x="38" y="36" width="1124" height="110" rx="22" fill="#0f172a" stroke="#334155"/>
+  <text x="72" y="92" font-family="Segoe UI, Arial" font-size="34" font-weight="800" fill="#e5e7eb">SecretFinder-pro Report</text>
+  <g fill="#1e293b" stroke="#334155"><rect x="72" y="114" width="140" height="30" rx="15"/><rect x="228" y="114" width="158" height="30" rx="15"/><rect x="402" y="114" width="150" height="30" rx="15"/><rect x="568" y="114" width="128" height="30" rx="15"/></g>
+  <g font-family="Segoe UI, Arial" font-size="14" fill="#94a3b8"><text x="93" y="135">Initial Inputs</text><text x="250" y="135">Extracted Links</text><text x="426" y="135">Findings</text><text x="590" y="135">Errors</text></g>
+  <rect x="38" y="174" width="260" height="410" rx="22" fill="#111827" stroke="#334155"/>
+  <rect x="66" y="205" width="204" height="42" rx="12" fill="#020617" stroke="#334155"/>
+  <text x="86" y="232" font-family="Segoe UI, Arial" font-size="15" fill="#94a3b8">Search URL or filename</text>
+  <g fill="#075985"><rect x="66" y="278" width="92" height="32" rx="16"/><rect x="166" y="278" width="104" height="32" rx="16"/><rect x="66" y="322" width="130" height="32" rx="16"/><rect x="66" y="366" width="164" height="32" rx="16"/></g>
+  <g font-family="Segoe UI, Arial" font-size="14" fill="#e0f2fe"><text x="88" y="300">All</text><text x="186" y="300">OpenAI Key</text><text x="86" y="344">Generic Token</text><text x="86" y="388">AWS Access Key</text></g>
+  <rect x="328" y="174" width="834" height="170" rx="22" fill="#111827" stroke="#334155"/>
+  <rect x="328" y="174" width="834" height="58" rx="22" fill="#1e293b"/>
+  <text x="356" y="211" font-family="Segoe UI, Arial" font-size="17" fill="#38bdf8">https://example.com/static/app.js</text>
+  <rect x="1028" y="189" width="94" height="28" rx="14" fill="#075985"/><text x="1049" y="209" font-family="Segoe UI, Arial" font-size="13" fill="#e0f2fe">2 findings</text>
+  <text x="356" y="270" font-family="Segoe UI, Arial" font-size="18" fill="#bae6fd">OpenAI Api Key</text>
+  <rect x="356" y="288" width="690" height="36" rx="10" fill="#422006" opacity="0.75"/>
+  <text x="375" y="312" font-family="Consolas, monospace" font-size="15" fill="#fde68a">sk-proj-********************************</text>
+  <rect x="328" y="372" width="834" height="170" rx="22" fill="#111827" stroke="#334155"/>
+  <rect x="328" y="372" width="834" height="58" rx="22" fill="#1e293b"/>
+  <text x="356" y="409" font-family="Segoe UI, Arial" font-size="17" fill="#38bdf8">file:///workspace/config.json</text>
+  <rect x="992" y="560" width="130" height="38" rx="19" fill="#075985"/><text x="1044" y="584" font-family="Segoe UI, Arial" font-size="14" fill="#e0f2fe">Top</text>
+  <rect x="992" y="606" width="130" height="38" rx="19" fill="#075985"/><text x="1035" y="630" font-family="Segoe UI, Arial" font-size="14" fill="#e0f2fe">Bottom</text>
+</svg>
